@@ -1,0 +1,4 @@
+order_id,item_price,buyer_shipping,sales_tax,cogs,seller_shipping_adj,expected_net_payout
+WN-1001,25.00,4.50,2.10,10.00,0.00,21.78
+WN-1002,60.00,8.77,5.20,28.00,0.00,52.75
+WN-1003,12.00,4.35,1.05,4.00,1.25,8.98
